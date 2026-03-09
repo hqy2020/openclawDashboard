@@ -2,6 +2,35 @@
   "generatedAt": "2026-03-08T07:54:00+08:00",
   "editions": [
     {
+      "id": "edition_openclaw_newspaper_ui_20260309_009",
+      "projectId": "openclaw-newspaper-ui",
+      "projectSlug": "OpenClaw-Newspaper-UI",
+      "slug": "qy-报纸联动样刊",
+      "title": "QY 报纸联动样刊",
+      "rawTitle": "qy-报纸联动样刊",
+      "summary": "把 qy-newspaper 产出的 HTML 样刊作为正常版次导入 OpenClaw Newspaper，并关联到本地个人报纸流整合事项。",
+      "density": "frontpage",
+      "densityLabel": "头版 / 项目总况",
+      "htmlUrl": "/projects/OpenClaw-Newspaper-UI/qy-报纸联动样刊.html",
+      "publishedAt": "2026-03-09T13:52:08+08:00",
+      "updatedAt": "2026-03-09T13:52:08+08:00",
+      "size": 1643,
+      "tags": [
+        "qy",
+        "integration",
+        "local-flow"
+      ],
+      "source": {
+        "channel": "qy-newspaper",
+        "generator": "qy-newspaper",
+        "sessionId": "qy-newspaper-demo",
+        "trackingIds": [
+          "tracking-local-newspaper-flow"
+        ],
+        "importMetaPath": "examples/qy-newspaper-import-meta.json"
+      }
+    },
+    {
       "id": "edition_claweyes_20260308_001",
       "projectId": "claweyes",
       "projectSlug": "ClawEyes",

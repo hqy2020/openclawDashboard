@@ -58,7 +58,7 @@
       "stage": "展示层 → 对话界面过渡阶段",
       "blockers": "缺正式 publish contract 与主会话 hook / relay。",
       "next": "先定最小 publish schema，再做 publish_to_newspaper 流水线。",
-      "updatedAt": "2026-03-08T17:08:28+08:00",
+      "updatedAt": "2026-03-09T13:52:08+08:00",
       "status": "active"
     },
     {

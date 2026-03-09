@@ -63,6 +63,11 @@ def render_html_document(title: str, summary: str, body_html: str, published_at:
 </html>'''
 
 
+def is_full_html_document(html: str) -> bool:
+    stripped = (html or '').lstrip().lower()
+    return stripped.startswith('<!doctype html') or stripped.startswith('<html')
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description='Publish one edition to OpenClaw Newspaper')
     parser.add_argument('--request', required=True, help='Path to PublishRequest JSON')
@@ -82,8 +87,9 @@ def main() -> None:
 
     published_at = request['edition'].get('publishedAt') or datetime.now().astimezone().isoformat(timespec='seconds')
     slug = request['edition'].get('slug') or slugify(request['edition']['title'])
-    body_html = request['content'].get('bodyHtml') or request['content'].get('html')
-    html = request['content'].get('html') if request['content'].get('html', '').lstrip().startswith('<!doctype html') else render_html_document(request['edition']['title'], request['edition'].get('summary', ''), body_html, published_at)
+    raw_html = request['content'].get('html', '')
+    body_html = request['content'].get('bodyHtml') or raw_html
+    html = raw_html if is_full_html_document(raw_html) else render_html_document(request['edition']['title'], request['edition'].get('summary', ''), body_html, published_at)
 
     project_editions = [e for e in editions if e['projectSlug'] == project['slug']]
     edition_id = next_edition_id(project['id'], published_at, len(project_editions))

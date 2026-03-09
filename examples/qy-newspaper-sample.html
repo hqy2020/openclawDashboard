@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QY 报纸样刊</title>
+  <style>
+    body { margin: 0; background: #efe6d6; color: #1d1712; font-family: "Source Han Serif SC", "Songti SC", serif; }
+    main { max-width: 980px; margin: 24px auto; background: #f8f2e8; padding: 28px 30px; box-shadow: 0 10px 32px rgba(0, 0, 0, .12); }
+    small { display: block; font: 11px/1.4 "Inter", sans-serif; letter-spacing: .1em; text-transform: uppercase; color: #6d6358; }
+    h1 { margin: 10px 0 14px; font-size: 46px; line-height: .95; }
+    p { font-size: 17px; line-height: 1.7; }
+    .grid { display: grid; grid-template-columns: 1.2fr .8fr; gap: 18px; }
+    .panel { border-left: 3px solid #7d1111; padding-left: 14px; }
+  </style>
+</head>
+<body>
+  <main>
+    <small>QY Newspaper Sample</small>
+    <h1>本地个人报纸流联动样刊</h1>
+    <div class="grid">
+      <div>
+        <p>这是一份来自 qy-newspaper 的 HTML 样刊，用来验证 OpenClaw Newspaper 能把外部生成的报纸页正常纳入项目版次阅读流。</p>
+        <p>验证目标不是另起一套页面，而是继续让用户在同一个项目长页里按版次连续翻阅，并能在门户页识别这是最新导入的 QY 版。</p>
+      </div>
+      <div class="panel">
+        <p>这版应当和 tracking item 关联，作为“持续优化事项已有专门版次”的证明。</p>
+        <p>导入后项目页应该出现明显的 QY 来源标识，并保留 iframe 连续阅读体验。</p>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

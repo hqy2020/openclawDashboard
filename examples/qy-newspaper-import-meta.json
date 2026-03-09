@@ -1,0 +1,15 @@
+{
+  "projectSlug": "OpenClaw-Newspaper-UI",
+  "title": "QY 报纸联动样刊",
+  "summary": "把 qy-newspaper 产出的 HTML 样刊作为正常版次导入 OpenClaw Newspaper，并关联到本地个人报纸流整合事项。",
+  "density": "frontpage",
+  "tags": [
+    "qy",
+    "integration",
+    "local-flow"
+  ],
+  "trackingIds": [
+    "tracking-local-newspaper-flow"
+  ],
+  "sourceSessionId": "qy-newspaper-demo"
+}

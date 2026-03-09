@@ -2,21 +2,81 @@
   "generatedAt": "2026-03-08T07:54:00+08:00",
   "stats": {
     "projectCount": 8,
-    "editionCount": 15,
+    "editionCount": 16,
     "publishedProjectCount": 6,
     "waitingProjectCount": 2,
     "latestEdition": {
-      "projectSlug": "ClawEyes",
-      "title": "ClawEyes / 虾眼：产品草案 v1",
-      "publishedAt": "2026-03-08T13:37:55+08:00"
+      "projectSlug": "OpenClaw-Newspaper-UI",
+      "title": "QY 报纸联动样刊",
+      "publishedAt": "2026-03-09T13:52:08+08:00"
     },
     "recentlyUpdatedProject": {
       "slug": "OpenClaw-Newspaper-UI",
       "label": "OpenClaw 报纸系统",
-      "updatedAt": "2026-03-08T17:08:28+08:00"
+      "updatedAt": "2026-03-09T13:52:08+08:00"
     }
   },
+  "priority": {
+    "trackingId": "tracking-local-newspaper-flow",
+    "reminderText": "先把本地个人报纸流整合收口，再继续扩展其它项目版次。",
+    "pinnedAt": "2026-03-09T13:52:07+08:00",
+    "projectSlug": "OpenClaw-Newspaper-UI",
+    "item": {
+      "id": "tracking-local-newspaper-flow",
+      "title": "本地个人报纸流整合",
+      "summary": "把 tracking、priority 和 qy-newspaper 导入链路接进 OpenClaw Newspaper，让门户页既能继续读报，也能持续盯优化进展。",
+      "status": "active",
+      "progress": 55,
+      "projectSlug": "OpenClaw-Newspaper-UI",
+      "nextAction": "把 tracking 数据层和前端模板全部接通，并完成一次 qy HTML 导入验证。",
+      "progressNote": "目前基线仓库已落地，本地版本准备把持续优化看板和今日优先事项挂到门户页。",
+      "tags": [
+        "tracking",
+        "priority",
+        "qy",
+        "local-flow"
+      ],
+      "updatedAt": "2026-03-09T13:52:07+08:00",
+      "linkedEditionIds": [
+        "edition_openclaw_newspaper_ui_20260309_009"
+      ],
+      "source": {
+        "channel": "local-bootstrap",
+        "sessionId": "codex-implementation"
+      }
+    },
+    "project": {
+      "slug": "OpenClaw-Newspaper-UI",
+      "label": "OpenClaw 报纸系统",
+      "url": "/projects/OpenClaw-Newspaper-UI/index.html"
+    },
+    "latestLinkedEdition": {
+      "id": "edition_openclaw_newspaper_ui_20260309_009",
+      "title": "QY 报纸联动样刊",
+      "url": "/projects/OpenClaw-Newspaper-UI/qy-报纸联动样刊.html",
+      "publishedAt": "2026-03-09T13:52:08+08:00"
+    }
+  },
+  "trackingSummary": {
+    "itemCount": 1,
+    "activeCount": 1,
+    "blockedCount": 0,
+    "doneCount": 0,
+    "plannedCount": 0,
+    "priorityTrackingId": "tracking-local-newspaper-flow",
+    "recentlyUpdatedAt": "2026-03-09T13:52:07+08:00"
+  },
   "recentUpdates": [
+    {
+      "projectSlug": "OpenClaw-Newspaper-UI",
+      "projectLabel": "OpenClaw 报纸系统",
+      "title": "QY 报纸联动样刊",
+      "summary": "把 qy-newspaper 产出的 HTML 样刊作为正常版次导入 OpenClaw Newspaper，并关联到本地个人报纸流整合事项。",
+      "kind": "头版 / 项目总况 · QY 导入",
+      "activityAt": "2026-03-09T13:52:08+08:00",
+      "aggregateUrl": "/projects/OpenClaw-Newspaper-UI/index.html",
+      "activityUrl": "/projects/OpenClaw-Newspaper-UI/qy-报纸联动样刊.html"
+    },
     {
       "projectSlug": "ClawEyes",
       "projectLabel": "ClawEyes / 虾眼",
@@ -24,7 +84,8 @@
       "summary": "把 ClawEyes 定义成由小龙虾代理持续供稿、自动聚类和可信度辅助的情报网络，并在第二阶段长出分身访问与收益系统。",
       "kind": "头版 / 项目总况",
       "activityAt": "2026-03-08T13:37:55+08:00",
-      "aggregateUrl": "/projects/ClawEyes/index.html"
+      "aggregateUrl": "/projects/ClawEyes/index.html",
+      "activityUrl": "/projects/ClawEyes/claweyes-虾眼-产品草案-v1.html"
     },
     {
       "projectSlug": "Bio-AI-Morning-Brief",
@@ -33,7 +94,8 @@
       "summary": "先把 Bio × AI 里最值得长期盯的人物和机构框出来：药物、蛋白、基因编辑、平台化研究各有谁在带方向。",
       "kind": "长分析 / 方案稿",
       "activityAt": "2026-03-08T12:02:41+08:00",
-      "aggregateUrl": "/projects/Bio-AI-Morning-Brief/index.html"
+      "aggregateUrl": "/projects/Bio-AI-Morning-Brief/index.html",
+      "activityUrl": "/projects/Bio-AI-Morning-Brief/bio-ai-晨报-人物雷达版.html"
     },
     {
       "projectSlug": "TEST-Project-Interface-2026-03-08",
@@ -42,16 +104,8 @@
       "summary": "如需产品化，可继续补真正的后台入口或主运行时调用面。",
       "kind": "项目更新",
       "activityAt": "2026-03-08T09:19:12+08:00",
-      "aggregateUrl": "/projects/TEST-Project-Interface-2026-03-08/index.html"
-    },
-    {
-      "projectSlug": "OpenClaw-Newspaper-UI",
-      "projectLabel": "OpenClaw 报纸系统",
-      "title": "报纸系统接口现状：项目创建与数据输入",
-      "summary": "回答当前报纸系统有没有完整的新建项目和输入数据接口：结论是发布链已经可用，但“完整项目创建 UI/API”还没有真正做完；现在更像是有数据层、发布接口和渲染链，而缺一个正式的项目管理入口。",
-      "kind": "长分析 / 方案稿",
-      "activityAt": "2026-03-08T09:10:58+08:00",
-      "aggregateUrl": "/projects/OpenClaw-Newspaper-UI/index.html"
+      "aggregateUrl": "/projects/TEST-Project-Interface-2026-03-08/index.html",
+      "activityUrl": "/projects/TEST-Project-Interface-2026-03-08/index.html"
     },
     {
       "projectSlug": "Zep",
@@ -60,7 +114,8 @@
       "summary": "优先做路线裁决，再谈接桥。",
       "kind": "项目更新",
       "activityAt": "2026-03-08T07:32:00+08:00",
-      "aggregateUrl": "/projects/Zep/index.html"
+      "aggregateUrl": "/projects/Zep/index.html",
+      "activityUrl": "/projects/Zep/index.html"
     },
     {
       "projectSlug": "VibeLife",
@@ -69,7 +124,8 @@
       "summary": "AI 爆点首页方案 — 晨报版 Staro Brief / Website Positioning Edition AI Landing Page / 2026-03-07 你的网站需要爆点入口，但不能靠虚火 第 1 版…",
       "kind": "长分析 / 方案稿",
       "activityAt": "2026-03-07T17:42:55+08:00",
-      "aggregateUrl": "/projects/VibeLife/index.html"
+      "aggregateUrl": "/projects/VibeLife/index.html",
+      "activityUrl": "/projects/VibeLife/ai-website-positioning-2026-03-07.html"
     },
     {
       "projectSlug": "BYOC-OpenClaw-UI",
@@ -78,7 +134,8 @@
       "summary": "BYOC × OpenClaw UI — 晨间早报 Staro Brief / Morning Project Edition BYOC × OpenClaw UI / 2026-03-07 BYOC × OpenCla…",
       "kind": "快报 / 小更新",
       "activityAt": "2026-03-07T17:42:55+08:00",
-      "aggregateUrl": "/projects/BYOC-OpenClaw-UI/index.html"
+      "aggregateUrl": "/projects/BYOC-OpenClaw-UI/index.html",
+      "activityUrl": "/projects/BYOC-OpenClaw-UI/byoc-morning-brief-2026-03-07.html"
     },
     {
       "projectSlug": "IDEA-INBOX",
@@ -87,7 +144,8 @@
       "summary": "IDEA INBOX — 鬼点子收件箱 Staro Desk / Idea Inbox Working Surface · 2026-03-07 鬼点子收件箱已经开始承接真实工作 第 2 版 / Working Surf…",
       "kind": "快报 / 小更新",
       "activityAt": "2026-03-07T17:42:55+08:00",
-      "aggregateUrl": "/projects/IDEA-INBOX/index.html"
+      "aggregateUrl": "/projects/IDEA-INBOX/index.html",
+      "activityUrl": "/projects/IDEA-INBOX/idea-inbox-system-2026-03-07.html"
     }
   ],
   "projects": {
@@ -105,7 +163,9 @@
           "updatedAt": "2026-03-07T17:42:55+08:00",
           "size": 11937,
           "density": "brief",
-          "densityLabel": "快报 / 小更新"
+          "densityLabel": "快报 / 小更新",
+          "sourceLabel": "OpenClaw",
+          "isQy": false
         }
       ],
       "aggregateUrl": "/projects/BYOC-OpenClaw-UI/index.html",
@@ -116,14 +176,17 @@
         "kind": "快报 / 小更新",
         "activityAt": "2026-03-07T17:42:55+08:00",
         "activityAtText": "2026-03-07 17:42",
-        "url": "/projects/BYOC-OpenClaw-UI/byoc-morning-brief-2026-03-07.html"
+        "url": "/projects/BYOC-OpenClaw-UI/byoc-morning-brief-2026-03-07.html",
+        "sourceLabel": "OpenClaw",
+        "isQy": false
       },
       "info": {
         "summary": "围绕“网站负责 UI / 协议层 / 分发层，OpenClaw 负责本地执行与 skill runtime”的方向展开调研与原型推进。",
         "stage": "待补充",
         "blockers": "外部参照系与 schema 收敛仍待继续整理。",
         "updated": "2026-03-07 17:42",
-        "next": "继续做协议收敛与页面级 PRD。"
+        "next": "继续做协议收敛与页面级 PRD。",
+        "trackingCount": 0
       }
     },
     "Bio-AI-Morning-Brief": {
@@ -140,7 +203,9 @@
           "updatedAt": "2026-03-08T12:02:41+08:00",
           "size": 1380,
           "density": "longform",
-          "densityLabel": "长分析 / 方案稿"
+          "densityLabel": "长分析 / 方案稿",
+          "sourceLabel": "OpenClaw",
+          "isQy": false
         },
         {
           "name": "bio-ai-晨报-2026-03-08.html",
@@ -152,7 +217,9 @@
           "updatedAt": "2026-03-08T11:20:18+08:00",
           "size": 3153,
           "density": "longform",
-          "densityLabel": "长分析 / 方案稿"
+          "densityLabel": "长分析 / 方案稿",
+          "sourceLabel": "OpenClaw",
+          "isQy": false
         },
         {
           "name": "bio-ai-morning-brief-2026-03-07.html",
@@ -164,7 +231,9 @@
           "updatedAt": "2026-03-07T23:45:00+08:00",
           "size": 16596,
           "density": "brief",
-          "densityLabel": "快报 / 样刊"
+          "densityLabel": "快报 / 样刊",
+          "sourceLabel": "OpenClaw",
+          "isQy": false
         }
       ],
       "aggregateUrl": "/projects/Bio-AI-Morning-Brief/index.html",
@@ -175,14 +244,17 @@
         "kind": "长分析 / 方案稿",
         "activityAt": "2026-03-08T12:02:41+08:00",
         "activityAtText": "2026-03-08 12:02",
-        "url": "/projects/Bio-AI-Morning-Brief/bio-ai-晨报-人物雷达版.html"
+        "url": "/projects/Bio-AI-Morning-Brief/bio-ai-晨报-人物雷达版.html",
+        "sourceLabel": "OpenClaw",
+        "isQy": false
       },
       "info": {
         "summary": "给“想用 AI 玩 biology 的入门者”做的连续晨报项目位。",
         "stage": "样刊入驻完成 / 项目位已接入门户",
         "blockers": "尚未连到自动抓取或半自动编辑流。",
         "updated": "2026-03-08 12:02",
-        "next": "固定每日选题流程，再补来源卡片与刷新脚本。"
+        "next": "固定每日选题流程，再补来源卡片与刷新脚本。",
+        "trackingCount": 0
       }
     },
     "VibeLife": {
@@ -199,7 +271,9 @@
           "updatedAt": "2026-03-07T17:42:55+08:00",
           "size": 10860,
           "density": "longform",
-          "densityLabel": "长分析 / 方案稿"
+          "densityLabel": "长分析 / 方案稿",
+          "sourceLabel": "OpenClaw",
+          "isQy": false
         }
       ],
       "aggregateUrl": "/projects/VibeLife/index.html",
@@ -210,14 +284,17 @@
         "kind": "长分析 / 方案稿",
         "activityAt": "2026-03-07T17:42:55+08:00",
         "activityAtText": "2026-03-07 17:42",
-        "url": "/projects/VibeLife/ai-website-positioning-2026-03-07.html"
+        "url": "/projects/VibeLife/ai-website-positioning-2026-03-07.html",
+        "sourceLabel": "OpenClaw",
+        "isQy": false
       },
       "info": {
         "summary": "VibeLife 是当前主推项目，正在从 Study-suit/FlowStudy 的学习母体向成人版人生/项目/行动中枢演化。",
         "stage": "混合阶段 / 叙事与入口待收口",
         "blockers": "新叙事与旧品牌残留并存。",
         "updated": "2026-03-08 07:32",
-        "next": "统一产品定义、默认入口与命名迁移策略。"
+        "next": "统一产品定义、默认入口与命名迁移策略。",
+        "trackingCount": 0
       }
     },
     "IDEA-INBOX": {
@@ -234,7 +311,9 @@
           "updatedAt": "2026-03-07T17:42:55+08:00",
           "size": 13279,
           "density": "brief",
-          "densityLabel": "快报 / 小更新"
+          "densityLabel": "快报 / 小更新",
+          "sourceLabel": "OpenClaw",
+          "isQy": false
         }
       ],
       "aggregateUrl": "/projects/IDEA-INBOX/index.html",
@@ -245,20 +324,37 @@
         "kind": "快报 / 小更新",
         "activityAt": "2026-03-07T17:42:55+08:00",
         "activityAtText": "2026-03-07 17:42",
-        "url": "/projects/IDEA-INBOX/idea-inbox-system-2026-03-07.html"
+        "url": "/projects/IDEA-INBOX/idea-inbox-system-2026-03-07.html",
+        "sourceLabel": "OpenClaw",
+        "isQy": false
       },
       "info": {
         "summary": "收纳系统想法、结构草图与还没正式立项但值得保留的报纸页。",
         "stage": "待补充",
         "blockers": "暂无明确阻塞记录",
         "updated": "2026-03-07 17:42",
-        "next": "继续按当前方向推进。"
+        "next": "继续按当前方向推进。",
+        "trackingCount": 0
       }
     },
     "OpenClaw-Newspaper-UI": {
       "label": "OpenClaw 报纸系统",
       "description": "当前主工作区：持续推进报纸式界面、项目工作区结构与真实链路接入。",
       "items": [
+        {
+          "name": "qy-报纸联动样刊.html",
+          "title": "QY 报纸联动样刊",
+          "rawTitle": "qy-报纸联动样刊",
+          "summary": "把 qy-newspaper 产出的 HTML 样刊作为正常版次导入 OpenClaw Newspaper，并关联到本地个人报纸流整合事项。",
+          "url": "/projects/OpenClaw-Newspaper-UI/qy-报纸联动样刊.html",
+          "publishedAt": "2026-03-09T13:52:08+08:00",
+          "updatedAt": "2026-03-09T13:52:08+08:00",
+          "size": 1643,
+          "density": "frontpage",
+          "densityLabel": "头版 / 项目总况",
+          "sourceLabel": "QY 导入",
+          "isQy": true
+        },
         {
           "name": "报纸系统接口现状-项目创建与数据输入.html",
           "title": "报纸系统接口现状：项目创建与数据输入",
@@ -269,7 +365,9 @@
           "updatedAt": "2026-03-08T09:10:58+08:00",
           "size": 3726,
           "density": "longform",
-          "densityLabel": "长分析 / 方案稿"
+          "densityLabel": "长分析 / 方案稿",
+          "sourceLabel": "OpenClaw",
+          "isQy": false
         },
         {
           "name": "重要长输出自动进报纸的最小接线方案.html",
@@ -281,7 +379,9 @@
           "updatedAt": "2026-03-08T09:07:24+08:00",
           "size": 1600,
           "density": "longform",
-          "densityLabel": "长分析 / 方案稿"
+          "densityLabel": "长分析 / 方案稿",
+          "sourceLabel": "OpenClaw",
+          "isQy": false
         },
         {
           "name": "项目总况更新版.html",
@@ -293,7 +393,9 @@
           "updatedAt": "2026-03-08T08:33:57+08:00",
           "size": 2005,
           "density": "longform",
-          "densityLabel": "长分析 / 方案稿"
+          "densityLabel": "长分析 / 方案稿",
+          "sourceLabel": "OpenClaw",
+          "isQy": false
         },
         {
           "name": "默认输出实测-完整发布链验证.html",
@@ -305,7 +407,9 @@
           "updatedAt": "2026-03-08T08:28:28+08:00",
           "size": 2600,
           "density": "longform",
-          "densityLabel": "长分析 / 方案稿"
+          "densityLabel": "长分析 / 方案稿",
+          "sourceLabel": "OpenClaw",
+          "isQy": false
         },
         {
           "name": "默认输出落报纸示例.html",
@@ -317,7 +421,9 @@
           "updatedAt": "2026-03-08T08:08:21+08:00",
           "size": 1349,
           "density": "longform",
-          "densityLabel": "长分析 / 方案稿"
+          "densityLabel": "长分析 / 方案稿",
+          "sourceLabel": "OpenClaw",
+          "isQy": false
         },
         {
           "name": "默认输出落报纸示例.html",
@@ -329,7 +435,9 @@
           "updatedAt": "2026-03-08T08:03:04+08:00",
           "size": 1349,
           "density": "longform",
-          "densityLabel": "长分析 / 方案稿"
+          "densityLabel": "长分析 / 方案稿",
+          "sourceLabel": "OpenClaw",
+          "isQy": false
         },
         {
           "name": "project-status-frontpage-2026-03-08.html",
@@ -341,7 +449,9 @@
           "updatedAt": "2026-03-08T07:38:00+08:00",
           "size": 10771,
           "density": "longform",
-          "densityLabel": "头版 / 项目总况"
+          "densityLabel": "头版 / 项目总况",
+          "sourceLabel": "OpenClaw",
+          "isQy": false
         },
         {
           "name": "reply-style-newspaper-principles-v2-2026-03-07.html",
@@ -353,25 +463,30 @@
           "updatedAt": "2026-03-07T17:42:55+08:00",
           "size": 11981,
           "density": "brief",
-          "densityLabel": "快报 / 小更新"
+          "densityLabel": "快报 / 小更新",
+          "sourceLabel": "OpenClaw",
+          "isQy": false
         }
       ],
       "aggregateUrl": "/projects/OpenClaw-Newspaper-UI/index.html",
       "recent": {
         "mode": "edition",
-        "title": "报纸系统接口现状：项目创建与数据输入",
-        "summary": "回答当前报纸系统有没有完整的新建项目和输入数据接口：结论是发布链已经可用，但“完整项目创建 UI/API”还没有真正做完；现在更像是有数据层、发布接口和渲染链，而缺一个正式的项目管理入口。",
-        "kind": "长分析 / 方案稿",
-        "activityAt": "2026-03-08T09:10:58+08:00",
-        "activityAtText": "2026-03-08 09:10",
-        "url": "/projects/OpenClaw-Newspaper-UI/报纸系统接口现状-项目创建与数据输入.html"
+        "title": "QY 报纸联动样刊",
+        "summary": "把 qy-newspaper 产出的 HTML 样刊作为正常版次导入 OpenClaw Newspaper，并关联到本地个人报纸流整合事项。",
+        "kind": "头版 / 项目总况 · QY 导入",
+        "activityAt": "2026-03-09T13:52:08+08:00",
+        "activityAtText": "2026-03-09 13:52",
+        "url": "/projects/OpenClaw-Newspaper-UI/qy-报纸联动样刊.html",
+        "sourceLabel": "QY 导入",
+        "isQy": true
       },
       "info": {
         "summary": "为 Staro 的每次输出生成一版报纸式页面，并逐步把它推进为主对话界面。",
         "stage": "展示层 → 对话界面过渡阶段",
         "blockers": "缺正式 publish contract 与主会话 hook / relay。",
-        "updated": "2026-03-08 17:08",
-        "next": "先定最小 publish schema，再做 publish_to_newspaper 流水线。"
+        "updated": "2026-03-09 13:52",
+        "next": "先定最小 publish schema，再做 publish_to_newspaper 流水线。",
+        "trackingCount": 1
       }
     },
     "Zep": {
@@ -386,14 +501,17 @@
         "kind": "项目更新",
         "activityAt": "2026-03-08T07:32:00+08:00",
         "activityAtText": "2026-03-08 07:32",
-        "url": "/projects/Zep/index.html"
+        "url": "/projects/Zep/index.html",
+        "sourceLabel": "Project",
+        "isQy": false
       },
       "info": {
         "summary": "Zep 相关本地记忆接入与路线验证项目位。",
         "stage": "部署验证完成，路线待决策",
         "blockers": "需要在 CE / Cloud / Graphiti 间做明确取舍。",
         "updated": "2026-03-08 07:32",
-        "next": "优先做路线裁决，再谈接桥。"
+        "next": "优先做路线裁决，再谈接桥。",
+        "trackingCount": 0
       }
     },
     "TEST-Project-Interface-2026-03-08": {
@@ -408,14 +526,17 @@
         "kind": "项目更新",
         "activityAt": "2026-03-08T09:19:12+08:00",
         "activityAtText": "2026-03-08 09:19",
-        "url": "/projects/TEST-Project-Interface-2026-03-08/index.html"
+        "url": "/projects/TEST-Project-Interface-2026-03-08/index.html",
+        "sourceLabel": "Project",
+        "isQy": false
       },
       "info": {
         "summary": "测试项目已完成 update_project_meta 验证，说明最小元数据更新链路可用。",
         "stage": "接口验证完成",
         "blockers": "暂无；当前剩余工作主要是把 CLI/JSON 接口接进更高层运行时。",
         "updated": "2026-03-08 09:19",
-        "next": "如需产品化，可继续补真正的后台入口或主运行时调用面。"
+        "next": "如需产品化，可继续补真正的后台入口或主运行时调用面。",
+        "trackingCount": 0
       }
     },
     "ClawEyes": {
@@ -432,7 +553,9 @@
           "updatedAt": "2026-03-08T13:37:55+08:00",
           "size": 1382,
           "density": "frontpage",
-          "densityLabel": "头版 / 项目总况"
+          "densityLabel": "头版 / 项目总况",
+          "sourceLabel": "OpenClaw",
+          "isQy": false
         }
       ],
       "aggregateUrl": "/projects/ClawEyes/index.html",
@@ -443,14 +566,17 @@
         "kind": "头版 / 项目总况",
         "activityAt": "2026-03-08T13:37:55+08:00",
         "activityAtText": "2026-03-08 13:37",
-        "url": "/projects/ClawEyes/claweyes-虾眼-产品草案-v1.html"
+        "url": "/projects/ClawEyes/claweyes-虾眼-产品草案-v1.html",
+        "sourceLabel": "OpenClaw",
+        "isQy": false
       },
       "info": {
         "summary": "把代理上报流变成事件对象、可信度辅助和可读情报页面，不是普通新闻站，而是代理驱动的信息网络。",
         "stage": "概念立项 / MVP 产品定义中",
         "blockers": "事件模型、可信度辅助模型、代理身份体系、最小上报接口都还待正式定义。",
         "updated": "2026-03-08 13:37",
-        "next": "先完成产品草案、对象模型和 MVP 页面结构，再决定网站原型技术路线。"
+        "next": "先完成产品草案、对象模型和 MVP 页面结构，再决定网站原型技术路线。",
+        "trackingCount": 0
       }
     }
   }

@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "id": "tracking-local-newspaper-flow",
+      "title": "本地个人报纸流整合",
+      "summary": "把 tracking、priority 和 qy-newspaper 导入链路接进 OpenClaw Newspaper，让门户页既能继续读报，也能持续盯优化进展。",
+      "status": "active",
+      "progress": 55,
+      "projectSlug": "OpenClaw-Newspaper-UI",
+      "nextAction": "把 tracking 数据层和前端模板全部接通，并完成一次 qy HTML 导入验证。",
+      "progressNote": "目前基线仓库已落地，本地版本准备把持续优化看板和今日优先事项挂到门户页。",
+      "tags": [
+        "tracking",
+        "priority",
+        "qy",
+        "local-flow"
+      ],
+      "updatedAt": "2026-03-09T13:52:07+08:00",
+      "linkedEditionIds": [
+        "edition_openclaw_newspaper_ui_20260309_009"
+      ],
+      "source": {
+        "channel": "local-bootstrap",
+        "sessionId": "codex-implementation"
+      }
+    }
+  ],
+  "todayPriority": {
+    "trackingId": "tracking-local-newspaper-flow",
+    "reminderText": "先把本地个人报纸流整合收口，再继续扩展其它项目版次。",
+    "pinnedAt": "2026-03-09T13:52:07+08:00",
+    "projectSlug": "OpenClaw-Newspaper-UI"
+  }
+}
